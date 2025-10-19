@@ -2,3 +2,7 @@
   "name": "pdf-chatbot-rag",
   "version": "1.0.0",
   "type": "module",
+  "description": "Chat with PDFs using retrieval-augmented generation, cited page-level ...",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
