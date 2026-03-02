@@ -3,3 +3,7 @@ import { runCli } from './cli.js';
 const P_NAME = 'pdf-chatbot-rag';
 const P_SHORT = 'pdf chatbot rag';
 const P_DESC = 'Chat with PDFs using retrieval-augmented generation, cited page-level answers, and a zero-dependency Node.js stack';
+
+export async function runCli(args) {
+  const program = args[0];
+  switch (program) {
