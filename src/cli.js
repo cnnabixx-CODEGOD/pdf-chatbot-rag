@@ -13,3 +13,7 @@ export async function runCli(args) {
       showHelp();
       process.exit(0);
     case 'demo':
+      runDemo();
+      process.exit(0);
+    case 'version':
+      console.log(P_NAME + ' 1.0.0
