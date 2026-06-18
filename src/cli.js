@@ -42,3 +42,5 @@ Commands:
 }
 
 function runDemo() {
+  console.log(`PdfChatbotRag. Welcome to pdf chatbot rag! This is a minimal demo. Run npm start for the real CLI.`);
+}
